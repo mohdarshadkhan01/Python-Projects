@@ -18,7 +18,3 @@ $ python lanes.py
 ## <img src="https://cdn-icons-png.flaticon.com/512/61/61180.png" width="30" height="30"><b> How to close</b>
 
 Just press q
-
-## 📺 <b> Demo </b>
-
-<img src="Finding_Lanes/capture.png" width=100% height=100%>
