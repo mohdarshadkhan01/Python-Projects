@@ -9,6 +9,8 @@ Python is required to run the script. Art and Random modules are used for this p
 Running the script is really simple! Just open a terminal in the folder where your script is located and run the following command:
 ```
 python main.py
-``
+```
+
+
 ### 📺 Demo
 ![Program Demo](./image.png)
