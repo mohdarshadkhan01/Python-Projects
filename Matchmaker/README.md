@@ -1,6 +1,6 @@
 # Matchmaker
 <p align="center">
-<img src="https://i.dlpng.com/static/png/6595008_preview.png" width=40% height=40%>
+
 
 ## 🛠️ Description
 
