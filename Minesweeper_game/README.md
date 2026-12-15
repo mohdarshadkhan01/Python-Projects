@@ -6,7 +6,3 @@ The classic Minesweeper game in python.
 
 ## How to run the script
 `python minesweeper.py`
-
-## Screenshot
-<img src="./images/1_ss.png" alt="pic1" />
-<img src="./images/2_ss.png" alt="pic1" />
